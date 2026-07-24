@@ -1,0 +1,6 @@
+{
+  "name": "SkillGap AI - Resume Analyzer",
+  "description": "An intelligent web application for deep semantic resume analysis, skill gap identification, match scoring, and AI career coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
